@@ -1,0 +1,106 @@
+body{
+    font-family: Arial; sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: f4f7fc;}
+  a{ margin-right: 15px;
+  text-decoration: none;
+  color: 1e3a5f;}
+  h1{
+    color: 1e3a5f;
+  }
+  h2{
+    color: #2c5a7a;
+  }
+  input, textarea{
+    margin-bottom: 10px;
+    padding: 9px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  input[type="submit"]{
+    background-color: 1e3a5f;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  ul{
+    list-style-type: none;
+    padding: 0;
+  }
+  li{
+    margin-bottom: 10px;
+  }
+  .logo{
+    text-align: left;
+    padding: 25px;
+    background-color: #1e3a5f;
+  }
+  .logo-first{
+    font-size: 32px;
+    font-weight: bold;
+    color: grey;
+    letter-spacing: 1px;
+  }
+  .logo-second{
+    font-size: 32px;
+    font-weight: bold;
+    color: gold;
+    letter-spacing: 1px;  
+  }
+    .job-card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      background-color: #fafafa;
+    }
+
+    /* Home page background */
+    .bg-home {
+      background-image: url('https://www.transparenttextures.com/patterns/cartographer.spng');
+      background-repeat: repeat;
+    }
+  
+    /* Jobs page background */
+    .bg-jobs {
+      background-image: url('https://www.transparenttextures.com/patterns/always-grey.png');
+      background-repeat: repeat;
+    }
+  
+    /* Employer Portal background */
+    .bg-employer {
+      background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+      background-repeat: repeat;
+    }
+  
+    /* Contact page background */
+    .bg-contact {
+      background-image: url('https://www.transparenttextures.com/patterns/brushed-alum.png');
+      background-repeat: repeat;
+    }
+  
+    /* About page background */
+    .bg-about {
+      background-image: url('https://www.transparenttextures.com/patterns/45-degree-fabric-light.png');
+      background-repeat: repeat;
+    }
+  
+    /* FAQ page background */
+    .bg-faq {
+      background-image: url('https://www.transparenttextures.com/patterns/diagonal-striped-brick.png');
+      background-repeat: repeat;
+    }
+  
+    /* Login & Signup background */
+    .bg-auth {
+      background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+      background-repeat: repeat;
+    }
+  
+    /* Job detail pages background */
+    .bg-detail {
+      background-image: url('https://www.transparenttextures.com/patterns/soft-wallpaper.png');
+      background-repeat: repeat;
+    }
